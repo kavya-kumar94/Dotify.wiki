@@ -86,19 +86,22 @@
          id: 1,
          title: "Classics",
          user_id: 1,
-         playlist_follows: [2,3]
+         playlist_follows: [2,3],
+         playlist_song_ids: [1, 5, 8]
          },
         2: {
          id: 2,
          title: "Rock",
          user_id: 2,
-         playlist_follows: [1,3]
+         playlist_follows: [1,3],
+         playlist_song_ids: [2, 6, 9]
          },
         3: {
          id: 3,
          title: "Groovy Tunes",
          user_id: 3,
-         playlist_follows: [1,2]
+         playlist_follows: [1,2],
+         playlist_song_ids: [3, 7, 10]
          }
        },
 
