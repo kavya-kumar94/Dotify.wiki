@@ -5,16 +5,19 @@
         1: {
           id: 1,
           username: "pam",
+          email: "pamlovesjim@gmail.com",
           user_follows: [2,3]
           },
         2: {
           id: 2,
           username: "michael",
+          email: "thatswhatshesaid@gmail.com",
           user_follows: [3]
           },
         3: {
           id: 3,
           username: "dwight",
+          email: "dundermifflinboy@gmail.com"
           user_follows: [1,2]
           }
       },
