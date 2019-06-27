@@ -1,4 +1,4 @@
-## Users
+## `users`
 
 | Column Name     | Data Type     | Details                      |
 | ----------------|:-------------:| ----------------------------:|
@@ -10,7 +10,7 @@
 | updated_at      | datetime      | not null                     |
 
 
-## Songs
+## `songs`
 
 | Column Name     | Data Type     | Details                      |
 | ----------------|:-------------:| ----------------------------:|
@@ -21,7 +21,7 @@
 | updated_at      | datetime      | not null                     |
 
 
-## Albums
+## `albums`
 
 | Column Name     | Data Type     | Details                      |
 | ----------------|:-------------:| ----------------------------:|
@@ -32,4 +32,34 @@
 | album_id        | integer       | not null                     |
 | created_at      | datetime      | not null                     |
 | updated_at      | datetime      | not null                     |
+
+## `artists`
+
+| Column Name     | Data Type     | Details                      |
+| ----------------|:-------------:| ----------------------------:|
+| id              | integer       | not null, primary key        |
+| name            | string        | not null,  indexed           |
+| created_at      | datetime      | not null                     |
+| updated_at      | datetime      | not null                     |
+
+## `playlists`
+
+| Column Name     | Data Type     | Details                      |
+| ----------------|:-------------:| ----------------------------:|
+| id              | integer       | not null, primary key        |
+| title           | string        | not null,  indexed           |
+| user_id         | integer       | not null                     |
+| created_at      | datetime      | not null                     |
+| updated_at      | datetime      | not null                     |
+
+## `playlist_songs`
+
+| Column Name     | Data Type     | Details                      |
+| ----------------|:-------------:| ----------------------------:|
+| id              | integer       | not null, primary key        |
+| playlist_id     | integer       | not null                     |
+| song_id         | integer       | not null                     |
+| created_at      | datetime      | not null                     |
+| updated_at      | datetime      | not null                     |
+
 
