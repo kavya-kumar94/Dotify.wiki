@@ -1,6 +1,6 @@
 Components:
 * `Root`
- * `App`
-   *`NavBar`
-   *(main components)
-   *`Footer`
+ ** `App`
+   ***`NavBar`
+   ***(main components)
+   ***`Footer`
