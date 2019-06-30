@@ -13,3 +13,4 @@
 6. Following playlists/ users
   * users can follow a user or a playlist if they are logged in
 7. Production README
+8. (BONUS) Queue songs
