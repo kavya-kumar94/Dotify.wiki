@@ -30,3 +30,15 @@ The following routes, defined in `App` will render the main components
 * `/library/artists`
   * `ArtistLiked`
     * `ArtistLikedItem`
+* `/library/songs`
+  * `SongLiked`
+    * `SongLikedItem`
+    * `PlaylistForm`
+* `/playlists/:playlistId`
+  * `PlaylistShow`
+* `/albums/:albumId`
+  * `AlbumShow`
+* `/artist/:artistId`
+  * `ArtistShow`
+* `/tracks/:trackId`
+  * `TrackShow`
