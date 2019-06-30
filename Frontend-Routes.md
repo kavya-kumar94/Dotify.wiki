@@ -33,7 +33,7 @@ The following routes, defined in `App` will render the main components
 * `/library/songs`
   * `SongLiked`
     * `SongLikedItem`
-    * `PlaylistForm`
+  * `PlaylistForm`
 * `/playlists/:playlistId`
   * `PlaylistShow`
 * `/albums/:albumId`
