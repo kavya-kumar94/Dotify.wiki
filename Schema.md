@@ -10,6 +10,7 @@
 | `created_at`     | datetime      | not null                     |
 | `updated_at`     | datetime      | not null                     |
 
+* indexing on `username`, `email`, and `session_token`
 
 ## `songs`
 
@@ -21,6 +22,7 @@
 | `created_at`    | datetime      | not null                     |
 | `updated_at`    | datetime      | not null                     |
 
+* indexing on `title` and `album_id`
 
 ## `albums`
 
@@ -34,6 +36,8 @@
 | `created_at`      | datetime      | not null                     |
 | `updated_at`      | datetime      | not null                     |
 
+* indexing on `title`
+
 ## `artists`
 
 | Column Name       | Data Type     | Details                      |
@@ -42,6 +46,8 @@
 | `name`            | string        | not null,  indexed           |
 | `created_at`      | datetime      | not null                     |
 | `updated_at`      | datetime      | not null                     |
+
+* indexing on `name`
 
 ## `playlists`
 
@@ -53,6 +59,8 @@
 | `created_at`      | datetime      | not null                     |
 | `updated_at`      | datetime      | not null                     |
 
+* indexing on `title` and `user_id`
+
 ## `playlist_songs`
 
 | Column Name       | Data Type     | Details                      |
@@ -62,6 +70,8 @@
 | `song_id`         | integer       | not null, indexed, unique    |
 | `created_at`      | datetime      | not null                     |
 | `updated_at`      | datetime      | not null                     |
+
+* indexing on `playlist_id` and `song_id`
 
 ## `user_follows`
 
@@ -73,6 +83,8 @@
 | `created_at`      | datetime      | not null                     |
 | `updated_at`      | datetime      | not null                     |
 
+* indexing on `follower_id` and `followee_id`
+
 ## `playlist_follows`
 
 | Column Name       | Data Type     | Details                      |
@@ -83,6 +95,8 @@
 | `created_at`      | datetime      | not null                     |
 | `updated_at`      | datetime      | not null                     |
 
+* indexing on `playlist_id` and `follower_id`
+
 ## `recently_played`
 
 | Column Name       | Data Type     | Details                      |
@@ -90,10 +104,12 @@
 | `id`              | integer       | not null, primary key        |
 | `user_id`         | integer       | not null, indexed, unique    |
 | `title`           | string        | not null                     |
-| `table`           | string        | not null                     |
-| `table_id`        | integer       | not null, indexed, unique    |
+| `type`           | string        | not null                     |
+| `type_id`        | integer       | not null, indexed, unique    |
 | `created_at`      | datetime      | not null                     |
 | `updated_at`      | datetime      | not null                     |
+
+* indexing on `user_id` and `type_id`
 
 ## `album_likes`
 
@@ -105,6 +121,8 @@
 | `created_at`      | datetime      | not null                     |
 | `updated_at`      | datetime      | not null                     |
 
+* indexing on `album_id` and `user_id`
+
 ## `artist_likes`
 
 | Column Name       | Data Type     | Details                      |
@@ -115,6 +133,8 @@
 | `created_at`      | datetime      | not null                     |
 | `updated_at`      | datetime      | not null                     |
 
+* indexing on `artist_id` and `user_id`
+
 ## `song_likes`
 
 | Column Name       | Data Type     | Details                      |
@@ -124,3 +144,5 @@
 | `user_id`         | integer       | not null, indexed, unique    |
 | `created_at`      | datetime      | not null                     |
 | `updated_at`      | datetime      | not null                     |
+
+* indexing on `song_id` and `user_id`
