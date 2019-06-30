@@ -12,3 +12,21 @@ The following routes, defined in `App` will render the main components
   * SessionForm
 * `/signup`
   * SessionForm
+* `/browse/featured`
+  * `PlaylistIndex`
+    * `PlaylistIndexItem`
+* `/browse/genres`
+  * `GenreIndex`
+    * `GenreIndexItem`
+* `/browse/artists`
+  * `ArtistIndex`
+    * `ArtistIndexItem`
+* `/library/playlists`
+  * `PlaylistLiked`
+    * `PlaylistLikedItem`
+* `/library/albums`
+  * `AlbumLiked`
+    * `AlbumLikedItem`
+* `/library/artists`
+  * `ArtistLiked`
+    * `ArtistLikedItem`
