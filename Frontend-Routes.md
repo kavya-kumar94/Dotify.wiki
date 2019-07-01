@@ -6,12 +6,19 @@ Components:
    *  `Footer`
 
 The following routes, defined in `App` will render the main components
+## `general`
 * `/`
   * Splash
 * `/login`
   * SessionForm
 * `/signup`
   * SessionForm
+## `users`
+* `/users/:userId`
+  *UserShow 
+  *UserIndex
+
+## `browse`
 * `/browse/featured`
   * `PlaylistIndex`
     * `PlaylistIndexItem`
@@ -21,6 +28,8 @@ The following routes, defined in `App` will render the main components
 * `/browse/artists`
   * `ArtistIndex`
     * `ArtistIndexItem`
+
+## `library`
 * `/library/playlists`
   * `PlaylistLiked`
     * `PlaylistLikedItem`
@@ -34,11 +43,28 @@ The following routes, defined in `App` will render the main components
   * `SongLiked`
     * `SongLikedItem`
   * `PlaylistForm`
+
+## `playlists`
 * `/playlists/:playlistId`
   * `PlaylistShow`
+
+## `albums`
 * `/albums/:albumId`
   * `AlbumShow`
 * `/artist/:artistId`
+
+## `artists`
   * `ArtistShow`
 * `/songs/:songId`
   * `SongShow`
+
+## `search`
+* `/search/`
+  * search component
+* `/search/input`
+  * search display component
+      * SongIndex
+      * AlbumIndex
+      * ArtistIndex
+      * PlaylistIndex
+      * UserIndex
