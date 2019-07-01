@@ -52,10 +52,12 @@ The following routes, defined in `App` will render the main components
 ## `albums`
 * `/albums/:albumId`
   * `AlbumShow`
-* `/artist/:artistId`
 
 ## `artists`
+* `/artist/:artistId`
   * `ArtistShow`
+
+## `songs`
 * `/songs/:songId`
   * `SongShow`
 
