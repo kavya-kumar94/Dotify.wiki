@@ -13,10 +13,11 @@ The following routes, defined in `App` will render the main components
   * SessionForm
 * `/signup`
   * SessionForm
+
 ## `users`
 * `/users/:userId`
-  *UserShow 
-  *UserIndex
+  * UserShow 
+  * UserIndex
 
 ## `browse`
 * `/browse/featured`
