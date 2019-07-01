@@ -16,8 +16,8 @@ The following routes, defined in `App` will render the main components
 
 ## `users`
 * `/users/:userId`
-  * UserShow 
-  * UserIndex
+  * `UserShow` 
+  * `UserIndex`
 
 ## `browse`
 * `/browse/featured`
