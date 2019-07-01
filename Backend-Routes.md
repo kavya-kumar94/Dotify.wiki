@@ -20,6 +20,12 @@
 * `GET /api/albums/:albumId` 
   * returns individual album information
 
+### songs
+* `GET /api/songs` 
+  * song index
+* `GET /api/songs/:songId` 
+  * returns individual song information
+
 ### playlists
 * `GET /api/playlists` 
   * playlist index
