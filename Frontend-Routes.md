@@ -3,7 +3,7 @@ Components:
    * `App`
    *  `NavBar`
    *  (main components)
-   *  `Footer`
+   *  `Music Player`
 
 The following routes, defined in `App` will render the main components
 ## `general`
