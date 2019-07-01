@@ -40,5 +40,5 @@ The following routes, defined in `App` will render the main components
   * `AlbumShow`
 * `/artist/:artistId`
   * `ArtistShow`
-* `/tracks/:trackId`
-  * `TrackShow`
+* `/songs/:songId`
+  * `SongShow`
