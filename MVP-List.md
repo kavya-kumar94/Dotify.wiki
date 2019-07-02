@@ -1,3 +1,5 @@
+## Dotify is a music streaming web app where users can search for and listen to songs, albums, or artists.
+
 ### 1. Hosting on Heroku (0.5 Days)
 ### 2. User signup, signin, demo/guest login (1 Day)
   * users can sign up, log in, and log out
