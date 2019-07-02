@@ -3,7 +3,7 @@
 
 ## API Endpoints
 ### users
-* `GET /api/users` 
+* `GET /api/users/:user_id` 
   * returns user information (saves, follows, liked playlists, artists, and albums)
 * `POST /api/users` 
   * create user profile
@@ -21,8 +21,6 @@
   * returns individual album information
 
 ### songs
-* `GET /api/songs` 
-  * song index
 * `GET /api/songs/:songId` 
   * returns individual song information
 
@@ -31,9 +29,9 @@
   * playlist index
 * `POST /api/playlists` 
   * create new playlist
-* `PATCH /api/playlists/:playlistId`
+* `PATCH /api/playlists/:id`
   * update playlist
-* `GET /api/playlists/:playlistId`
+* `GET /api/playlists/:id`
   * returns individual playlist information
 
 ### artists
@@ -41,3 +39,10 @@
   * artist index
 * `GET /api/artists/:artistId` 
   * returns individual artist information
+
+### likes
+create + destroy
+nest under user_id
+### follows
+create + destroy
+nest under user_id
