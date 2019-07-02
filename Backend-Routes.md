@@ -3,7 +3,7 @@
 
 ## API Endpoints
 ### users
-* `GET /api/users/:user_id` 
+* `GET /api/users/:id` 
   * returns user information (saves, follows, liked playlists, artists, and albums)
 * `POST /api/users` 
   * create user profile
@@ -17,11 +17,11 @@
 ### albums
 * `GET /api/albums` 
   * album index
-* `GET /api/albums/:album_id` 
+* `GET /api/albums/:id` 
   * returns individual album information
 
 ### songs
-* `GET /api/songs/:song_id` 
+* `GET /api/songs/:id` 
   * returns individual song information
 
 ### playlists
@@ -37,16 +37,16 @@
 ### artists
 * `GET /api/artists` 
   * artist index
-* `GET /api/artists/:artist_id` 
+* `GET /api/artists/:id` 
   * returns individual artist information
 
 ### likes
-* `POST /api/users/:user_id/likes`
+* `POST /api/likes`
   * likes a playlist, artist, or song
-* `DELETE /api/users/:user_id/likes`
+* `DELETE /api/likes/:id`
   * unlike a playlist, artist, or song
 ### follows
-* `POST /api/users/:user_id/follows`
+* `POST /api/follows`
   * follows a user or playlist
-* `DELETE /api/users/:user_id/follows`
+* `DELETE /api/follows/:id`
   * unfollow a user or playlist
