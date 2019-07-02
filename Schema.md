@@ -23,6 +23,7 @@
 | `updated_at`    | datetime      | not null                     |
 
 * indexing on `title` and `album_id`
+* songs have one album
 
 ## `albums`
 
@@ -37,6 +38,7 @@
 | `updated_at`      | datetime      | not null                     |
 
 * indexing on `title`
+* albums have one artist
 
 ## `artists`
 
@@ -60,6 +62,7 @@
 | `updated_at`      | datetime      | not null                     |
 
 * indexing on `title` and `user_id`
+* playlists have one user
 
 ## `playlist_songs`
 
@@ -72,6 +75,8 @@
 | `updated_at`      | datetime      | not null                     |
 
 * indexing on `playlist_id` and `song_id`
+* playlists have many songs
+* songs have one playlist
 
 ## `user_follows`
 
@@ -84,6 +89,7 @@
 | `updated_at`      | datetime      | not null                     |
 
 * indexing on `follower_id` and `followee_id`
+* users have many followers
 
 ## `playlist_follows`
 
@@ -96,6 +102,7 @@
 | `updated_at`      | datetime      | not null                     |
 
 * indexing on `playlist_id` and `follower_id`
+* playlists have many followers
 
 ## `recently_played`
 
@@ -122,6 +129,7 @@
 | `updated_at`      | datetime      | not null                     |
 
 * indexing on `album_id` and `user_id`
+* Joins table for album_likes and users
 
 ## `artist_likes`
 
@@ -134,6 +142,7 @@
 | `updated_at`      | datetime      | not null                     |
 
 * indexing on `artist_id` and `user_id`
+* Joins table for artist_likes and users
 
 ## `song_likes`
 
@@ -146,3 +155,5 @@
 | `updated_at`      | datetime      | not null                     |
 
 * indexing on `song_id` and `user_id`
+* Joins table for song_likes and users
+
