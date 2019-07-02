@@ -60,14 +60,3 @@ The following routes, defined in `App` will render the main components
 ## `songs`
 * `/songs/:songId`
   * `SongShow`
-
-## `search`
-* `/search/`
-  * search component
-* `/search/input`
-  * search display component
-      * SongIndex
-      * AlbumIndex
-      * ArtistIndex
-      * PlaylistIndex
-      * UserIndex
