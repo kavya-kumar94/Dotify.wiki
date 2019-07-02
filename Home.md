@@ -2,7 +2,10 @@ Welcome to the Dotify wiki!
 
 This is a clone of the Spotify web app. 
 
+[Live Site](placeholder)
+
 ## Design Documents:
+
 * [Sample State](https://github.com/kavya-kumar94/Stripeify/wiki/Sample-State)
 * [Database Schema](https://github.com/kavya-kumar94/Stripeify/wiki/Schema)
 * [Backend Routes](https://github.com/kavya-kumar94/Stripeify/wiki/Backend-Routes)
