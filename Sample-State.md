@@ -194,7 +194,7 @@
     ui: {
        currentSong: 3,
        loading: true/false
-     },
+    },
     errors: {
        login: "Incorrect username or password, please try again." ,
        playlist: ["Playlist must have a title" , "This song has already been added to this playlist."]
