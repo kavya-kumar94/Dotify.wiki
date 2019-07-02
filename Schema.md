@@ -156,7 +156,7 @@
 | ------------------|:-------------:| ----------------------------:|
 | `id`              | integer       | not null, primary key        |
 | `song_id`         | integer       | not null, indexed, unique, foreign key    |
-| `user_id`         | integer       | not null, indexed, unique, foreign    |
+| `user_id`         | integer       | not null, indexed, unique, foreign key    |
 | `created_at`      | datetime      | not null                     |
 | `updated_at`      | datetime      | not null                     |
 
