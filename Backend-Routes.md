@@ -17,11 +17,11 @@
 ### albums
 * `GET /api/albums` 
   * album index
-* `GET /api/albums/:albumId` 
+* `GET /api/albums/:album_id` 
   * returns individual album information
 
 ### songs
-* `GET /api/songs/:songId` 
+* `GET /api/songs/:song_id` 
   * returns individual song information
 
 ### playlists
@@ -37,7 +37,7 @@
 ### artists
 * `GET /api/artists` 
   * artist index
-* `GET /api/artists/:artistId` 
+* `GET /api/artists/:artist_id` 
   * returns individual artist information
 
 ### likes
