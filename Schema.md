@@ -20,11 +20,13 @@
 | `id`            | integer       | not null, primary key        |
 | `title`         | string        | not null,  indexed           |
 | `album_id`      | integer       | not null,  indexed           |
+| `duration`      | integer       |                              |
 | `created_at`    | datetime      | not null                     |
 | `updated_at`    | datetime      | not null                     |
 
 * indexing on `title` and `album_id`
 * songs belong to an album
+* songs belong to a genre
 
 ## `albums`
 
@@ -33,7 +35,7 @@
 | `id`              | integer       | not null, primary key        |
 | `title`           | string        | not null,  indexed           |
 | `year`            | integer       | not null                     |
-| `genre`           | string        | not null                     |
+| `genre_id`        | integer       | not null                     |
 | `artist_id`       | integer       | not null                     |
 | `created_at`      | datetime      | not null                     |
 | `updated_at`      | datetime      | not null                     |
@@ -41,6 +43,7 @@
 * indexing on `title`
 * albums belong to an artist
 * albums have many songs
+* albums belong to a genre
 
 ## `artists`
 
@@ -53,6 +56,7 @@
 
 * indexing on `name`
 * artists have many albums
+* artists belong to a genre
 
 ## `playlists`
 
@@ -60,12 +64,12 @@
 | ------------------|:-------------:| ----------------------------:|
 | `id`              | integer       | not null, primary key        |
 | `title`           | string        | not null,  indexed, unique   |
-| `user_id`         | integer       | not null,  indexed, unique   |
+| `creator_id`         | integer       | not null,  indexed, unique   |
 | `created_at`      | datetime      | not null                     |
 | `updated_at`      | datetime      | not null                     |
 
-* indexing on `title` and `user_id`
-* playlists belong to a user
+* indexing on `title` and `creator_id`
+* playlists belong to a creator
 
 ## `playlist_songs`
 
@@ -114,8 +118,7 @@
 | `id`              | integer       | not null, primary key        |
 | `user_id`         | integer       | not null, indexed, unique    |
 | `title`           | string        | not null                     |
-| `type`           | string        | not null                     |
-| `type_id`        | integer       | not null, indexed, unique    |
+| `type`            | string        | not null                     |
 | `created_at`      | datetime      | not null                     |
 | `updated_at`      | datetime      | not null                     |
 
@@ -160,3 +163,10 @@
 * indexing on `song_id` and `user_id`
 * Joins table for song_likes and users
 
+## `genre`
+
+| Column Name       | Data Type     | Details                      |
+| ------------------|:-------------:| ----------------------------:|
+| `id`              | integer       | not null, primary key        |
+| `name`            | string        | not null, unique             |
+* genres have many albums, artists, and songs
