@@ -41,6 +41,7 @@
   * returns individual artist information
 
 ### likes
+* `POST /api/users/:user_id/
 create + destroy
 nest under user_id
 ### follows
