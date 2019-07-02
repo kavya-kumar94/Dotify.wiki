@@ -42,8 +42,11 @@
 
 ### likes
 * `POST /api/users/:user_id/likes`
+  * likes a playlist, artist, or song
 * `DELETE /api/users/:user_id/likes`
-
+  * unlike a playlist, artist, or song
 ### follows
 * `POST /api/users/:user_id/follows`
+  * follows a user or playlist
 * `DELETE /api/users/:user_id/follows`
+  * unfollow a user or playlist
