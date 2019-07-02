@@ -15,15 +15,15 @@
 
 ## `songs`
 
-| Column Name     | Data Type     | Details                      |
-| ----------------|:-------------:| ----------------------------:|
-| `id`            | integer       | not null, primary key        |
-| `title`         | string        | not null,  indexed           |
-| `album_id`      | integer       | not null,  indexed           |
-| `duration`      | integer       |                              |
-| `created_at`    | datetime      | not null                     |
-| `updated_at`    | datetime      | not null                     |
-
+| Column Name     | Data Type     | Details                        |
+| ----------------|:-------------:| ------------------------------:|
+| `id`            | integer       | not null, primary key          |
+| `title`         | string        | not null,  indexed             |
+| `album_id`      | integer       | not null,  indexed, foreign key|
+| `duration`      | integer       |                                |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
+ 
 * indexing on `title` and `album_id`
 * songs belong to an album
 * songs belong to a genre
@@ -35,8 +35,8 @@
 | `id`              | integer       | not null, primary key        |
 | `title`           | string        | not null,  indexed           |
 | `year`            | integer       | not null                     |
-| `genre_id`        | integer       | not null                     |
-| `artist_id`       | integer       | not null                     |
+| `genre_id`        | integer       | not null, foreign key        |
+| `artist_id`       | integer       | not null, foreign key        |
 | `created_at`      | datetime      | not null                     |
 | `updated_at`      | datetime      | not null                     |
 
@@ -60,26 +60,26 @@
 
 ## `playlists`
 
-| Column Name       | Data Type     | Details                      |
-| ------------------|:-------------:| ----------------------------:|
-| `id`              | integer       | not null, primary key        |
-| `title`           | string        | not null,  indexed, unique   |
-| `creator_id`         | integer       | not null,  indexed, unique   |
-| `created_at`      | datetime      | not null                     |
-| `updated_at`      | datetime      | not null                     |
+| Column Name       | Data Type     | Details                                |
+| ------------------|:-------------:| --------------------------------------:|
+| `id`              | integer       | not null, primary key                  |
+| `title`           | string        | not null,  indexed, unique             |
+| `creator_id`      | integer       | not null,  indexed, unique, foreign key|
+| `created_at`      | datetime      | not null                               |
+| `updated_at`      | datetime      | not null                               |
 
 * indexing on `title` and `creator_id`
 * playlists belong to a creator
 
 ## `playlist_songs`
 
-| Column Name       | Data Type     | Details                      |
-| ------------------|:-------------:| ----------------------------:|
-| `id`              | integer       | not null, primary key        |
-| `playlist_id`     | integer       | not null, indexed, unique    |
-| `song_id`         | integer       | not null, indexed, unique    |
-| `created_at`      | datetime      | not null                     |
-| `updated_at`      | datetime      | not null                     |
+| Column Name       | Data Type     | Details                                   |
+| ------------------|:-------------:| -----------------------------------------:|
+| `id`              | integer       | not null, primary key                     |
+| `playlist_id`     | integer       | not null, indexed, unique, foreign key    |
+| `song_id`         | integer       | not null, indexed, unique, foreign key    |
+| `created_at`      | datetime      | not null                                  |
+| `updated_at`      | datetime      | not null                                  |
 
 * indexing on `playlist_id` and `song_id`
 * playlists have many songs
@@ -87,14 +87,14 @@
 
 ## `user_follows`
 
-| Column Name       | Data Type     | Details                      |
-| ------------------|:-------------:| ----------------------------:|
-| `id`              | integer       | not null, primary key        |
-| `follower_id`     | integer       | not null, indexed, unique    |
-| `followee_id`     | integer       | not null, indexed, unique    |
-| `created_at`      | datetime      | not null                     |
-| `updated_at`      | datetime      | not null                     |
-
+| Column Name       | Data Type     | Details                                   |
+| ------------------|:-------------:| -----------------------------------------:|
+| `id`              | integer       | not null, primary key                     |
+| `follower_id`     | integer       | not null, indexed, unique, foreign key    |
+| `followee_id`     | integer       | not null, indexed, unique, foreign key    |
+| `created_at`      | datetime      | not null                                  |
+| `updated_at`      | datetime      | not null                      |
+        
 * indexing on `follower_id` and `followee_id`
 * users have many followers
 
@@ -103,8 +103,8 @@
 | Column Name       | Data Type     | Details                      |
 | ------------------|:-------------:| ----------------------------:|
 | `id`              | integer       | not null, primary key        |
-| `playlist_id`     | integer       | not null, indexed, unique    |
-| `follower_id`     | integer       | not null, indexed, unique    |
+| `playlist_id`     | integer       | not null, indexed, unique, foreign key    |
+| `follower_id`     | integer       | not null, indexed, unique, foreign key    |
 | `created_at`      | datetime      | not null                     |
 | `updated_at`      | datetime      | not null                     |
 
@@ -116,7 +116,7 @@
 | Column Name       | Data Type     | Details                      |
 | ------------------|:-------------:| ----------------------------:|
 | `id`              | integer       | not null, primary key        |
-| `user_id`         | integer       | not null, indexed, unique    |
+| `user_id`         | integer       | not null, indexed, unique, foreign key    |
 | `title`           | string        | not null                     |
 | `type`            | string        | not null                     |
 | `created_at`      | datetime      | not null                     |
@@ -129,8 +129,8 @@
 | Column Name       | Data Type     | Details                      |
 | ------------------|:-------------:| ----------------------------:|
 | `id`              | integer       | not null, primary key        |
-| `album_id`        | integer       | not null, indexed, unique    |
-| `user_id`         | integer       | not null, indexed, unique    |
+| `album_id`        | integer       | not null, indexed, unique, foreign key    |
+| `user_id`         | integer       | not null, indexed, unique, foreign key    |
 | `created_at`      | datetime      | not null                     |
 | `updated_at`      | datetime      | not null                     |
 
@@ -142,7 +142,7 @@
 | Column Name       | Data Type     | Details                      |
 | ------------------|:-------------:| ----------------------------:|
 | `id`              | integer       | not null, primary key        |
-| `artist_id`       | integer       | not null, indexed, unique    |
+| `artist_id`       | integer       | not null, indexed, unique, foreign key    |
 | `user_id`         | integer       | not null, indexed, unique    |
 | `created_at`      | datetime      | not null                     |
 | `updated_at`      | datetime      | not null                     |
@@ -155,8 +155,8 @@
 | Column Name       | Data Type     | Details                      |
 | ------------------|:-------------:| ----------------------------:|
 | `id`              | integer       | not null, primary key        |
-| `song_id`         | integer       | not null, indexed, unique    |
-| `user_id`         | integer       | not null, indexed, unique    |
+| `song_id`         | integer       | not null, indexed, unique, foreign key    |
+| `user_id`         | integer       | not null, indexed, unique, foreign    |
 | `created_at`      | datetime      | not null                     |
 | `updated_at`      | datetime      | not null                     |
 
