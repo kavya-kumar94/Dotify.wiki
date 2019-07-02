@@ -20,6 +20,7 @@
 | `id`            | integer       | not null, primary key          |
 | `title`         | string        | not null,  indexed             |
 | `album_id`      | integer       | not null,  indexed, foreign key|
+| `genre_id`      | integer       | not null,  indexed, foreign key|
 | `duration`      | integer       |                                |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
@@ -51,6 +52,7 @@
 | ------------------|:-------------:| ----------------------------:|
 | `id`              | integer       | not null, primary key        |
 | `name`            | string        | not null,  indexed           |
+| `genre_id`      | integer       | not null,  indexed, foreign key|
 | `created_at`      | datetime      | not null                     |
 | `updated_at`      | datetime      | not null                     |
 
