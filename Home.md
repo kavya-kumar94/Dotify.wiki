@@ -1,4 +1,4 @@
-Welcome to the Stripeify wiki!
+Welcome to the Dotify wiki!
 
 This is a clone of the Spotify web app. 
 
