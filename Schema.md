@@ -11,6 +11,7 @@
 | `updated_at`     | datetime      | not null                     |
 
 * indexing on `username`, `email`, and `session_token`
+* users have many playlists and followers
 
 ## `songs`
 
@@ -39,6 +40,7 @@
 
 * indexing on `title`
 * albums have one artist
+* albums have many songs
 
 ## `artists`
 
@@ -50,6 +52,7 @@
 | `updated_at`      | datetime      | not null                     |
 
 * indexing on `name`
+* artists have many albums
 
 ## `playlists`
 
@@ -76,7 +79,7 @@
 
 * indexing on `playlist_id` and `song_id`
 * playlists have many songs
-* songs have one playlist
+* songs belong to one playlist
 
 ## `user_follows`
 
