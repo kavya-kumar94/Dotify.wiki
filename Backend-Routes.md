@@ -41,9 +41,9 @@
   * returns individual artist information
 
 ### likes
-* `POST /api/users/:user_id/
-create + destroy
-nest under user_id
+* `POST /api/users/:user_id/likes`
+* `DELETE /api/users/:user_id/likes`
+
 ### follows
-create + destroy
-nest under user_id
+* `POST /api/users/:user_id/follows`
+* `DELETE /api/users/:user_id/follows`
