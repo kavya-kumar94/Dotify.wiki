@@ -25,7 +25,7 @@
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
  
-* indexing on `title` and `album_id`
+* indexing on `title`, `album_id`, and `genre_id`
 * songs belong to an album
 * songs belong to a genre
 
@@ -41,7 +41,7 @@
 | `created_at`      | datetime      | not null                     |
 | `updated_at`      | datetime      | not null                     |
 
-* indexing on `title`
+* indexing on `title`, `genre_id`, and `artist_id`
 * albums belong to an artist
 * albums have many songs
 * albums belong to a genre
@@ -56,7 +56,7 @@
 | `created_at`      | datetime      | not null                     |
 | `updated_at`      | datetime      | not null                     |
 
-* indexing on `name`
+* indexing on `name` and `genre_id`
 * artists have many albums
 * artists belong to a genre
 
