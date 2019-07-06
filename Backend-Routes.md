@@ -40,6 +40,12 @@
 * `GET /api/artists/:id` 
   * returns individual artist information
 
+### genres
+* `GET /api/genres`
+  * genre index
+* `GET /api/genres/:id`
+  * returns individual genre information
+
 ### likes
 * `POST /api/likes`
   * likes a playlist, artist, or song
