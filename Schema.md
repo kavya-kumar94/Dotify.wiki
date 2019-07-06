@@ -165,7 +165,7 @@
 * indexing on `song_id` and `user_id`
 * Joins table for song_likes and users
 
-## `genre`
+## `genres`
 
 | Column Name       | Data Type     | Details                      |
 | ------------------|:-------------:| ----------------------------:|
