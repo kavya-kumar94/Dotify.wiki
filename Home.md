@@ -2,7 +2,7 @@ Welcome to the Dotify wiki!
 
 This is a clone of the Spotify web app. 
 
-[Live Site](placeholder)
+[Live Site](https://dotify-app.herokuapp.com/#/)
 
 ## Design Documents:
 
